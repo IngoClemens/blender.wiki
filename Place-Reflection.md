@@ -14,8 +14,7 @@
 
 # Tool Panel
 By default the tool panel to access the settings prior entering the tool
-is hidden. To display the tool panel choose:
-    3D Panel > Object > Place Reflection > Toggle Tool Panel
+is hidden. To display the tool panel choose: **3D Panel > Object > Place Reflection > Toggle Tool Panel**
 The panel will be displayed in the tool panels tool tab. If it's not
 displayed directly you need to move the mouse over the tool panel to
 force a refresh.
