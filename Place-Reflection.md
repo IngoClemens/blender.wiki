@@ -1,4 +1,4 @@
-#Usage
+# Usage
 1. Select the light or object to place.
 2. Activate placeReflection from the object menu in the 3d view or by
    searching for it with F3.
@@ -12,7 +12,7 @@
 6. Adjust the additional options, like axis or affecting only position
    or rotation through the operator panel at the bottom of the 3d view.
 
-#Tool Panel
+# Tool Panel
 By default the tool panel to access the settings prior entering the tool
 is hidden. To display the tool panel choose:
     3D Panel > Object > Place Reflection > Toggle Tool Panel
