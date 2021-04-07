@@ -5,3 +5,6 @@
 4. Use the scrollwheel on the mouse to set the distance of the object to the surface. When holding Shift the movement gets slower, holding Ctrl increases the speed.
 5. Press Return/Enter to exit the tool or RMB to cancel.
 6. Adjust the additional options, like axis or affecting only position or rotation through the operator panel at the bottom of the 3d view.
+
+# Video
+http://www.braverabbit.com/place-reflection
