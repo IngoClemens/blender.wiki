@@ -139,4 +139,5 @@ To add a tool with more than one property enter the names for the properties in 
 1. Press the folder icon to the right of the **Import** field.
 2. Select the JSON file of the configuration you want to import a group or tool from.
 3. From the **Command** dropdown menu choose the group or tool. Tools are indented in the list for better recignition. If a group name is selected the entire group with all included tools is imported. If a tool name is selected only this tool will be imported.
-4. Press **Import**.
+4. From the **Group** dropdown menu choose the group the tool should be added to.
+5. Press **Import**.
