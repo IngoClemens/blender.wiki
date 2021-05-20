@@ -74,8 +74,8 @@ To add a tool with more than one property enter the names for the properties in 
 2. Choose the tool the new tool should be added after from the **After Tool** dropdown menu.
 3. Activate the **New Set** checkbox.
 4. Enter a name for the set in the **Set Name** field.
-5. Enter the number of buttons per row in the **Column Count** field. If there are more buttons than columns a new row will be added.
-6. Enter the **Labels**, **Commands**, **Tooltips** and **Icons** in the respective fields in a semicolon-separated style. The number of items have to match across each of the fields.
+5. Enter the number of buttons per row in the **Row Buttons** field. If there are more buttons than the defined number a new row will be added.
+6. Enter the **Labels**, **Commands**, **Tooltips** and **Icons** in the respective fields in a semicolon-separated style. The number of items have to match across each of the fields. If the buttons only should contain icons or symbols, as defined by the **Icons** field and the optional check box **Icon Only**, the button **Labels** still need to be defined as this is mandatory for registering the buttons.
 7. Optionally add one or more properties to the set.
 8. Press **Add Tool**.
 
@@ -110,7 +110,7 @@ To add a tool with more than one property enter the names for the properties in 
 ## Edit a Tool
 1. Select the group the tool belongs to from the **Group** dropdown menu.
 2. Select the tool you want to delete from the **Tool** dropdown menu.
-3. Edit the tool data as when adding a tool.
+3. Edit the tool data as when adding a tool. To keep the current data contained in a field it's also possible to put in an asterisk (*) for better readability.
 4. Press **Edit**.
 
 
