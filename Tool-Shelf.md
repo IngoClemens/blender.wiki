@@ -63,17 +63,17 @@ For assigning commands or scripts to a button you can also use the currently ope
 1. Follow steps 1-6 from **Create a simple tool**.
 2. Turn on the **Property** checkbox.
 3. Add a name for the property in the **Name** field.
-4. Enter a default value for the property in the **Value** field. The string entered defines the property type. Enter True or False for a checkbox, a floating point number (i.e. 1.0) for a float field, an integer value for an integer field (i.e. 1) or _string_ for a string field. You can also set a minimum and maximum value for the value by providing the values in a comma-separated manner, i.e. 1.0,0.0,10.0.
-5. To direct the command for the button to use the property use PROP in the code where the property value should be placed.
+4. Enter a default value for the property in the **Value** field. The string entered defines the property type. Enter True or False for a checkbox, a floating point number (i.e. 1.0) for a float field, an integer value for an integer field (i.e. 1) or _string_ for a string field. You can also set a minimum and maximum value for the value by providing the values in a comma-separated manner, i.e. _1.0,0.0,10.0_.
+5. To direct the command for the button to use the property use _PROP_ in the code where the property value should be placed.
 
 ## Enum properties
-To include a dropdown list, or enum property, add the values of the list separated by colons, i.e. body:head:arms:legs. To set one specific entry as the default value add an asterisk before the name, i.e. body:head:*arms:legs. When querying the selection from the button command a string is returned, representing the 0-based index of the list item which is selected.
+To include a dropdown list, or enum property, add the values of the list separated by colons, i.e. _body:head:arms:legs_. To set one specific entry as the default value add an asterisk before the name, i.e. _body:head:*arms:legs_. When querying the selection from the button command a string is returned, representing the 0-based index of the list item which is selected.
 
 ## Include multiple properties
-To add a tool with more than one property enter the names for the properties in the property **Name** field separated by semicolons. The same goes for the values in the **Value** field. The number of semicolon-separated items have to be the same in the **Name** and **Value** fields. To access the properties from the button command use PROP1 for the first property, PROP2 for the second and so on.
+To add a tool with more than one property enter the names for the properties in the property **Name** field separated by semicolons. The same goes for the values in the **Value** field. The number of semicolon-separated items have to be the same in the **Name** and **Value** fields. To access the properties from the button command use _PROP1_ for the first property, _PROP2_ for the second and so on.
 
 ## Property row
-By default all properties are organized in a single layout column, making them appear stacked in the panel. To safe space or organize them visually it's possible to have two or more properties aligned in a row. When entering the property names in the **Name** field enclose the ones to be grouped in either round or corner brackets, i.e. (X Axis;Y Axis;Z Axis) or [X Axis;YAxis;Z Axis]. The values in the **Value** field don't need to be grouped. When more than two properties are grouped their labels will not be shown to safe space.
+By default all properties are organized in a single layout column, making them appear stacked in the panel. To safe space or organize them visually it's possible to have two or more properties aligned in a row. When entering the property names in the **Name** field enclose the ones to be grouped in either round or corner brackets, i.e. _(X Axis;Y Axis;Z Axis)_ or _[X Axis;YAxis;Z Axis]_. The values in the **Value** field don't need to be grouped. When more than two properties are grouped their labels will not be shown to safe space.
 
 ## Create a tool set
 1. Select the group the tool should be placed in from the **Group** dropdown menu.
