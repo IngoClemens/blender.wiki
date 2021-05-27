@@ -119,8 +119,7 @@ By default all properties are organized in a single layout column, making them a
 3. Edit the tool data as when adding a tool. To keep the current data contained in a field it's also possible to put in an asterisk (*) for better readability.
 4. Press **Edit**.
 
-**Note**
-_When editing tools the **Add-on Toggle** and **New Set** checkboxes are being shown, to indicate if a tool belongs to either of them. This assignment is read-only, even though it's possible to toggle the state of the checkbox; changing the state doesn't affect the updated configuration._
+**Note**: _When editing tools the **Add-on Toggle** and **New Set** checkboxes are being shown, to indicate if a tool belongs to either of them. This assignment is read-only, even though it's possible to toggle the state of the checkbox; changing the state doesn't affect the updated configuration._
 
 
 ## Reorder a Group
