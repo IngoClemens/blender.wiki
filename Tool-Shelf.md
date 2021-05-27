@@ -63,7 +63,7 @@ For assigning commands or scripts to a button you can also use the currently ope
 1. Follow steps 1-6 from **Create a simple tool**.
 2. Turn on the **Property** checkbox.
 3. Add a name for the property in the **Name** field.
-4. Enter a default value for the property in the **Value** field. The string entered defines the property type. Enter True or False for a checkbox, a floating point number (i.e. 1.0) for a float field, an integer value for an integer field (i.e. 1) or _string_ for a string field. You can also set a minimum and maximum value for the value by providing the values in a comma-separated manner, i.e. _1.0,0.0,10.0_.
+4. Enter a default value for the property in the **Value** field. The string entered defines the property type. Enter _True_ or _False_ for a checkbox, a floating point number (i.e. _1.0_) for a float field, an integer value for an integer field (i.e. _1_) or _string_ for a string field. You can also set a minimum and maximum value for the value by providing the values in a comma-separated manner, i.e. _1.0,0.0,10.0_.
 5. To direct the command for the button to use the property use _PROP_ in the code where the property value should be placed.
 
 ## Enum properties
