@@ -1,5 +1,6 @@
 ## PickWalk
 Navigate through a hierarchy of objects or bones of an armature.
+It basically copies the default pickwalking behaviour of Maya with additional selection extension and opposite side switching.
 
 [Documentation](https://github.com/IngoClemens/blender/wiki/PickWalk)
 
