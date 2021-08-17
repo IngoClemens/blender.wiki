@@ -32,9 +32,9 @@ Pickwalking can be used in edit mode for mesh and curve objects to navigate betw
 ### Mesh
 Mesh vertex navigation is based on the screen direction and therefore is influenced by the view direction. If a vertex cannnot be assigned to one of the four available directions it cannot be selected. This is the case when more than four vertices/edges are connected to one vertex.
 
-To access all connected vertices of a vertex use Ctrl + Alt + Left/Right Arrow to cycle between these.
+To access all connected vertices of a vertex use *Ctrl + Alt + Left/Right Arrow* to cycle between these.
 
-When pickwalking between vertices of a set of extruded edges you can use Ctrl + Up/Right to select the next vertex and Ctrl + Down/Left to select the previous vertex.
+When pickwalking between vertices of a set of extruded edges you can use *Ctrl + Up/Right* to select the next vertex and *Ctrl + Down/Left* to select the previous vertex.
 
 ### Curve
-When pickwalking between points of a curve you can use Ctrl + Up/Right to select the next vertex and Ctrl + Down/Left to select the previous vertex. When reaching the last/first point the selection wraps and the first/last point is selected respectively.
+When pickwalking between points of a curve you can use *Ctrl + Up/Right* to select the next vertex and *Ctrl + Down/Left* to select the previous vertex. When reaching the last/first point the selection wraps and the first/last point is selected respectively.
