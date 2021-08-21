@@ -17,6 +17,9 @@ Keymaps are assigned automatically when loading the add-on and are available in 
                           or child.
 - Ctrl + Alt + Left/Right Arrow: Select Opposite. When in mesh edit mode it cycles through the connected vertices.
 
+### Note for macOS users
+The pickWalk keymaps conflict with the default key assignments for mission control in the system's preferences. You need to disable these in *System Preferences > Mission Control* and *System Preferences > Keyboard > Shortcuts > Mission Control*.
+
 ## Side Identifiers
 The default side identifiers recognised are:
 
