@@ -9,6 +9,11 @@ Perform a reflection-based placement of lights (or any other object) on a mesh b
 
 [Documentation](https://github.com/IngoClemens/blender/wiki/Place-Reflection)
 
+## Thumb Mate
+Create customizable thumbnail previews for object assets in the asset browser.
+
+[Documentation](https://github.com/IngoClemens/blender/wiki/Tool-Shelf)
+
 ## Tool Shelf
 Save scripts as buttons and organize them in groups for easy access.
 
