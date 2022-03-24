@@ -1,0 +1,10 @@
+# Usage
+1. Open the Asset Browser.
+2. Select one or more objects in the scene which are already assets or should be marked as assets. Alternatively you can select the enclosing collection to process all objects inside.
+3. From the Asset Browser's menu choose **Render > Render Selected Objects**.
+
+### Update the preview of an already existing asset.
+1. Select the asset in the Asset Browser and choose **Render > Update Selected Asset** or press the **Update** button located in the asset's preview area.
+
+# Video
+https://vimeo.com/533881257
