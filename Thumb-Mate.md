@@ -9,4 +9,4 @@
 1. Select the asset in the Asset Browser and choose **Render > Update Selected Asset** or press the **Update** button located in the asset's preview area.
 
 # Video
-https://vimeo.com/533881257
+https://vimeo.com/692178682
