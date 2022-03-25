@@ -6,7 +6,9 @@
 3. From the Asset Browser's menu choose **Render > Render Selected Objects**.
 
 ### Update the preview of an already existing asset
-1. Select the asset in the Asset Browser and choose **Render > Update Selected Asset** or press the **Update** button located in the asset's preview area.
+1. Select the asset in the Asset Browser.
+2. Choose **Render > Update Selected Asset** or press the **Update** button located in the asset's preview area.
+3. You can also select multiple objects in the scene and choose **Render > Render Selected Objects**.
 
 # Video
 https://vimeo.com/692178682
