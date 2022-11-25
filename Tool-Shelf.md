@@ -64,7 +64,7 @@ For assigning commands or scripts to a button you can also use the currently ope
 2. Turn on the **Property** checkbox.
 3. Add a name for the property in the **Name** field.
 4. Enter a default value for the property in the **Value** field. The string entered defines the property type. Enter _True_ or _False_ for a checkbox, a floating point number (i.e. _1.0_) for a float field, an integer value for an integer field (i.e. _1_) or _string_ for a string field. You can also set a minimum and maximum value for the value by providing the values in a comma-separated manner, i.e. _1.0,0.0,10.0_.
-5. To direct the command for the button to use the property use _PROP_ in the code where the property value should be placed.
+5. To direct the command for the button to use the property use _PROP_ or _PROP1_ in the code where the property value should be placed.
 
 ## Enum properties
 To include a dropdown list, or enum property, add the values of the list separated by colons, i.e. _body:head:arms:legs_. To set one specific entry as the default value add an asterisk before the name, i.e. _body:head:*arms:legs_. When querying the selection from the button command a string is returned, representing the 0-based index of the list item which is selected.
