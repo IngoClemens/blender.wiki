@@ -24,7 +24,7 @@ Since Blender doesn't offer any outside access to the dependency graph in it's c
 
 # Version 1.0.0 Important Changes
 
-## Compatibility
+## Breaking Changes
 Existing RBF setups created with previous versions are not directly compatible with the new release.
 However, when opening files containing obsolete setups a message is displayed informing about the incompatibility. Also, no controls are accessible in the side panel of the RBF Nodes editor.
 
