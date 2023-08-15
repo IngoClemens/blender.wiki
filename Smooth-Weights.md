@@ -1,62 +1,91 @@
 # Description
 
 Smooth Weights is an advanced tool for smoothing mesh weights in Blender. It is designed to reduce the amount of tedious weight painting for character meshes and simplifying the general skinning workflow.
-The tool comes with a set of options to customize the smoothing process to meet varying requirements.
+The tool comes with a set of options to customize the smoothing process to meet varying requirements:
 
-*Surface vs. Volume Smoothing*
+**Surface vs. Volume Smoothing**
+By default _Surface_ smoothing is active. This averages the weights for a vertex and the weights of the neighbouring vertices.
+In _Volume_ mode the smoothing is performed based on the proximity of other vertices. These don't have to necessarily be connected. Only the distance its taken into account. This can help to smooth of the weights of across several discontinuous islands, such as overlapping geometry. Volume smoothing should be handled with care as it can easily introduce weights in areas which shouldn't be affected.
 
-# Usage
+**Use Islands**
+By default weights are smoothed across shell boundaries to maintain the integrity of the mesh when deformed. This means that the opposite vertex of a border point receives the same weight as it's border sibling. This greatly helps to keep mesh seams together during animation.
 
-To be done
+**Affect Selected**
+Use this to constrain the smoothing to a certain area or to keep vertices from being smoothed.
 
-# Limitations
+**Locked Weights**
+If a vertex group is locked the weights cannot be changed during the smoothing process. However, it is possible to ignore the locked status of the vertex group.
 
-1. In order to play back or render a scene containing RBF nodes it's mandatory that the add-on is installed.
-Since Blender doesn't offer any outside access to the dependency graph in it's current state, the evaluation of the RBF nodes needs to get triggered through the add-on. If the add-on is not available the nodes don't know when to evaluate.
+**Number Of Maximum Groups**
+Blender has no direct way of limiting the number of vertex groups per vertex when painting weights. Even though there are ways, these are not directly accessible in primary tools. But depending on the production requirements it might be necessary to make sure that a maximum number of groups is not exceeded.
+Smooth Weights directly allows to limit the number of groups while working and it's even possible to change the setting on the fly.
 
-2. Even though the virtual number of input and output values is unlimited there is an internal limit due to technical limitations of Blender. Currently a pose can store 1024 values which are shared amongst driver and driven values. If this value is not sufficient it can be easily expanded on demand by your local coding mate.
+**Flooding**
+To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
 
-# Version 1.0.0 Important Changes
+**Maximum Control**
+All smooth-related settings can be adjusted while using the tool.
+In addition, almost all keymaps are customizable from the preferences.
 
-## Breaking Changes
-Existing RBF setups created with previous versions are not directly compatible with the new release.
-However, when opening files containing obsolete setups a message is displayed informing about the incompatibility. Also, no controls are accessible in the side panel of the RBF Nodes editor.
+# Tool Access
 
-Still, older setups can be converted and updated to work with the current version of RBF Nodes.
-This is done by deactivating the RBF setup and activating it again.
+Smooth Weights can be found in:
 
-Use the following steps to convert an existing RBF setup to match the new version:
-1. Press Reset RBF in the RBF editor's side panel.
-2. Press Activate RBF in the same panel.
+**3D View Side Panel**
+The _Tool_ tab contains a folder with the name _Smooth Weights_
 
+**Object Menu**
+The add-on adds a new menu item to _3D View > Object > Smooth Weights_.
 
-## Important Changes
+# Requirements
+The mesh needs to have at least two vertex groups for the panel and menu item to show. There is no need to smooth weights for only one vertex group.
 
-### Locked Nodes
-When activating the RBF setup all input and output nodes are now locked to prevent editing. This is meant as a guide since setting up properties should always be done in advance and before defining poses.
+# Quick Start
+1. Select the mesh in object mode.
+2. From the side panel in the 3D view choose the _Tool_ tab.
+3. Open the folder _Smooth Weights_.
+4. Press _Brush_.
+5. All settings can either be adjusted from the side panel before entering the tool or via keymaps while the tool is active.
+6. LMB paint over the mesh to smooth the weights.
 
-### Shape Keys
-When poses already exist it's usually not possible to add input or output properties because all properties need to exist in all poses and have to be different. Also, there needs to be a rest pose.
-If a new property is added and a pose is set there is no way to tell what the rest pose values of this property is.
-The only exception are shape keys, and this has been added to the current version.
-When a new shape key property is added after poses already exist it can be assumed when creating a new pose that the current shape key value should only be used for this pose and be at zero for all other poses.
+# Keymaps
 
+The default keymaps are:
 
-## Other Changes
+**B: Brush size**
+Hold B while dragging the cursor left/right to adjust the size.
+Hold Shift for faster adjustment and Ctrl for slower.
+Make sure to hover over the mesh.
 
-- Updated node names to differentiate between inputs and outputs.
+**S: Brush strength**
+Hold S while dragging the cursor left/right to adjust the strength.
+Hold Shift for faster adjustment and Ctrl for slower.
+Make sure to hover over the mesh.
 
-- Improved interpolation for quaternion-based rotation.
+**1/2/3/4: Brush Curve Falloff**
+The numbers correspond in order to: None, Linear, Smooth, Narrow.
 
-- Improved error messages.
+**A: Affect Selected**
 
+**L: Ignore Lock**
 
-## Fixes
+**I: Use Islands**
 
-- RBF calculation is offset by one frame.
+**N: Normalize**
 
-- Quaternion output depends on the Euler axis selection.
+**O: Oversampling**
+Hold O while pressing + or - to increase or decrease the oversampling value.
 
-- Shape key drivers remain when resetting the RBF.
+**V: Volume (off for surface smoothing)**
 
-- Shape key data block names other than the default are not respected.
+**R: Volume Range**
+Hold R while dragging the cursor left/right to adjust the range.
+Hold Shift for faster adjustment and Ctrl for slower.
+Make sure to hover over the mesh.
+
+**M: Limit Max Groups**
+
+**G: Groups**
+Hold G while pressing + or - to increase or decrease the number of vertex groups.
+
+All keymaps are customizable from the add-on preferences.
