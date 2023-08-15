@@ -1,0 +1,1 @@
+Smooth mesh weights by averaging neighbouring weights
