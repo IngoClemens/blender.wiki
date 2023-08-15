@@ -1,19 +1,13 @@
 # Description
 
-RBF Nodes is a node-based RBF solver for Blender. It allows to drive multiple properties with multiple driver values.
+Smooth Weights is an advanced tool for smoothing mesh weights in Blender. It is designed to reduce the amount of tedious weight painting for character meshes and simplifying the general skinning workflow.
+The tool comes with a set of options to customize the smoothing process to meet varying requirements.
 
-RBF stands for Radial Basis Function and is used to approximate or interpolate a given set of values at any defined sample point. RBFs have a wide range of applications and can be very helpful when regular ways of driving values fail in 3D animation. It basically allows the user to interpolate multiple values based on a set of sample values, or poses which are defined by the artist in advance.
-For standard drivers, such multi-value interpolation is not easily, or even impossible to achieve.
-Like, a driver in Blender can have multiple input values but only one output target.
-RBFs can solve multiple output values based on multiple input values.
-
-RBF Nodes has its own node tree to make it independent from any modes and panels. Even though RBFs are commonly used for rigging to drive certain deformation effects it would be a waste to limit it to armatures only. Therefore, you can use it with objects, armatures, shaders and geometry nodes, which makes it very versatile.
+##Surface vs. Volume Smoothing
 
 # Usage
 
-For getting a quick first impression see: https://vimeo.com/727526812
-
-For a more thorough introduction see: https://vimeo.com/727526953
+To be done
 
 # Limitations
 
