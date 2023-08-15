@@ -93,50 +93,50 @@ All keymaps are customizable from the add-on preferences.
 
 # Properties
 
-## Radius
+### Radius
 
 The brush radius in generic Blender units.
 
-## Strength
+### Strength
 
 The strength of the smoothing effect. A value of 1 defines a full averaging with neighbouring weights.
 
-## Curve
+### Curve
 
 The brush falloff curve. The further away from the brush center a vertex is the less the smoothing effect will be. Vertices close to the brush center will be affected most.
 
-## Affect Selected
+### Affect Selected
 
 Smoothes only the selected vertices. When off only unselected vertices are affected.
 
-## Ignore Lock
+### Ignore Lock
 
 Smooth the weights of vertex groups even if these are locked.
 
-## Use Islands
+### Use Islands
 
 Extends the smoothing across an island boundary by trying to find an equivalent vertex on a neighbouring island boundary in surface mode. This can help maintain mesh continuity during the deformation.
 
-## Normalize
+### Normalize
 
 Normalize the averaged weights to a sum of 1.
 
-## Oversampling
+### Oversampling
 
 The number of iterations for the smoothing. If set to 1 only one smoothing pass is performed. Since neighbouring vertices are not necessarily in order this can lead to a slight jitter while painting. If the smoothing is done is more than one pass this jitter can be reduced. The strength of each pass is divided by the oversampling value for better control.
 
-## Use Volume
+### Use Volume
 
 Enables the _Volume_ mode where weights are smoothed based on the vertex distance. Since it's volume based the weights can also spread across islands and nearby surfaces. When off the weights are smoothed based on the connected neighbours in _Surface_ mode.
 
-## Volume Range
+### Volume Range
 
 The fraction of the brush size in which neighbouring vertices are considered for smoothing for each vertex in volume mode. This is equivalent to connected vertices in _Surface_ mode. The range factor acts as a multiplier for the _Radius_ value.
 
-## Limit Groups
+### Limit Groups
 
 Enables limiting of the maximum number of vertex groups a vertex can be assigned to.
 
-## Max Groups
+### Max Groups
 
 The maximum number of vertex groups a vertex can be assigned to.
