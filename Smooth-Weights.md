@@ -3,7 +3,7 @@
 Smooth Weights is an advanced tool for smoothing mesh weights in Blender. It is designed to reduce the amount of tedious weight painting for character meshes and simplifying the general skinning workflow.
 The tool comes with a set of options to customize the smoothing process to meet varying requirements.
 
-##Surface vs. Volume Smoothing
+## Surface vs. Volume Smoothing
 
 # Usage
 
