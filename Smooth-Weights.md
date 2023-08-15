@@ -41,7 +41,7 @@ The add-on adds a new menu item to _3D View > Object > Smooth Weights_.
 The mesh needs to have at least two vertex groups for the panel and menu item to show. There is no need to smooth weights for only one vertex group.
 
 # Quick Start
-1. Select the mesh in object mode.
+1. Select the mesh in object mode. There is no need to enter weight painting mode.
 2. From the side panel in the 3D view choose the _Tool_ tab.
 3. Open the folder _Smooth Weights_.
 4. Press _Brush_.
