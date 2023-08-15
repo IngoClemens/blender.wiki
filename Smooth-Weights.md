@@ -21,7 +21,7 @@ Blender has no direct way of limiting the number of vertex groups per vertex whe
 Smooth Weights directly allows to limit the number of groups while working and it's even possible to change the setting on the fly.
 
 **Flooding**
-To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
+To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_ and always uses the _Surface_ mode.
 
 **Maximum Control**
 All smooth-related settings can be adjusted while using the tool.
@@ -45,8 +45,9 @@ The mesh needs to have at least two vertex groups for the panel and menu item to
 2. From the side panel in the 3D view choose the _Tool_ tab.
 3. Open the folder _Smooth Weights_.
 4. Press _Brush_.
-5. All settings can either be adjusted from the side panel before entering the tool or via keymaps while the tool is active.
+5. All settings can either be adjusted from the side panel before entering the tool or via keymaps while the tool is active. The current settings are displayed via an in-view info in the lower left corner of the 3D view.
 6. LMB paint over the mesh to smooth the weights.
+7. Press _Enter_ to finish the tool or _Esc_/_RMB_ to cancel.
 
 # Keymaps
 
@@ -89,3 +90,53 @@ Make sure to hover over the mesh.
 Hold G while pressing + or - to increase or decrease the number of vertex groups.
 
 All keymaps are customizable from the add-on preferences.
+
+# Properties
+
+## Radius
+
+The brush radius in generic Blender units.
+
+## Strength
+
+The strength of the smoothing effect. A value of 1 defines a full averaging with neighbouring weights.
+
+## Curve
+
+The brush falloff curve. The further away from the brush center a vertex is the less the smoothing effect will be. Vertices close to the brush center will be affected most.
+
+## Affect Selected
+
+Smoothes only the selected vertices. When off only unselected vertices are affected.
+
+## Ignore Lock
+
+Smooth the weights of vertex groups even if these are locked.
+
+## Use Islands
+
+Extends the smoothing across an island boundary by trying to find an equivalent vertex on a neighbouring island boundary in surface mode. This can help maintain mesh continuity during the deformation.
+
+## Normalize
+
+Normalize the averaged weights to a sum of 1.
+
+## Oversampling
+
+The number of iterations for the smoothing. If set to 1 only one smoothing pass is performed. Since neighbouring vertices are not necessarily in order this can lead to a slight jitter while painting. If the smoothing is done is more than one pass this jitter can be reduced. The strength of each pass is divided by the oversampling value for better control.
+
+## Use Volume
+
+Enables the _Volume_ mode where weights are smoothed based on the vertex distance. Since it's volume based the weights can also spread across islands and nearby surfaces. When off the weights are smoothed based on the connected neighbours in _Surface_ mode.
+
+## Volume Range
+
+The fraction of the brush size in which neighbouring vertices are considered for smoothing for each vertex in volume mode. This is equivalent to connected vertices in _Surface_ mode. The range factor acts as a multiplier for the _Radius_ value.
+
+## Limit Groups
+
+Enables limiting of the maximum number of vertex groups a vertex can be assigned to.
+
+## Max Groups
+
+The maximum number of vertex groups a vertex can be assigned to.
