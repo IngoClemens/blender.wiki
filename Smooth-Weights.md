@@ -11,7 +11,7 @@ In _Volume_ mode the smoothing is performed based on the proximity of other vert
 By default weights are smoothed across shell boundaries to maintain the integrity of the mesh when deformed. This means that the opposite vertex of a border point receives the same weight as it's border sibling. This greatly helps to keep mesh seams together during animation.
 
 **Affect Selected**
-Use this to constrain the smoothing to a certain area or to keep vertices from being smoothed.
+Use this to constrain the smoothing to a certain area or to keep vertices from being smoothed. _Affect Selected_ is considered if _Use Selection_ is active.
 
 **Locked Weights**
 If a vertex group is locked the weights cannot be changed during the smoothing process. However, it is possible to ignore the locked status of the vertex group.
@@ -48,6 +48,7 @@ The mesh needs to have at least two vertex groups for the panel and menu item to
 5. All settings can either be adjusted from the side panel before entering the tool or via keymaps while the tool is active. The current settings are displayed via an in-view info in the lower left corner of the 3D view.
 6. LMB paint over the mesh to smooth the weights.
 7. Press _Enter_ to finish the tool or _Esc_/_RMB_ to cancel.
+8. To undo the last stroke while the tool is active use the default key for undo, without any modifiers.
 
 # Keymaps
 
@@ -65,6 +66,8 @@ Make sure to hover over the mesh.
 
 **1/2/3/4: Brush Curve Falloff**
 The numbers correspond in order to: None, Linear, Smooth, Narrow.
+
+**Q: Use Selection**
 
 **A: Affect Selected**
 
@@ -104,6 +107,10 @@ The strength of the smoothing effect. A value of 1 defines a full averaging with
 ### Curve
 
 The brush falloff curve. The further away from the brush center a vertex is the less the smoothing effect will be. Vertices close to the brush center will be affected most.
+
+### Use Selection
+
+If enabled _Affect Selected_ is evaluated to smooth either selected or unselected vertices. If disabled, all vertices will be affected, regardless their selection state.
 
 ### Affect Selected
 
