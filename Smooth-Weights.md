@@ -41,10 +41,19 @@ The add-on adds new menu items to _3D View (Object Mode) > Object > Smooth Weigh
 The add-on adds new menu items to _3D View (Weight Paint Mode) > Weights > Smooth Weights_.
 
 # Requirements
-The mesh needs to have at least two vertex groups for the panel and menu item to show. There is no need to smooth weights for only one vertex group.
+The mesh needs to have at least two vertex groups for the panel and menu items to show. There is no need to smooth weights for only one vertex group.
+
+# Known Issues
+**Standard Brush Display**
+When smoothing the mesh in Blender's Weight Paint Mode the standard brush will be displayed along with the Smooth Weights brush because the standard brush display cannot be disabled when another tool is active.
+
+**Paint Position Precision**
+When painting on a currently deformed mesh smoothing weights will affect the position of the vertices. The deformed position is stored at the beginning of the stroke and is used for the duration of the stroke. If the position of a vertex changes too much over the course of the stroke the precision of the brush will gradually be reduced. To again improve the precision end the stroke and start a new one. Ending a stroke will trigger re-evaluation of the deformed points.
+This is a known limitation because Blender needs to evaluate the deformed mesh to get the current point position which reduces performance during the current brush stroke.
 
 # Quick Start
-1. Select the mesh in object or weight paint mode. There is no need to explicitly enter weight painting mode.
+**Paint**
+1. Select the mesh in _Object_ or _Weight Paint_ mode. There is no need to explicitly enter _Weight Paint_ mode.
 2. From the side panel in the 3D view choose the _Tool_ tab.
 3. Open the folder _Smooth Weights_.
 4. Press _Brush_.
@@ -52,6 +61,12 @@ The mesh needs to have at least two vertex groups for the panel and menu item to
 6. LMB paint over the mesh to smooth the weights.
 7. Press _Enter_ to finish the tool or _Esc_/_RMB_ to cancel.
 8. To undo the last stroke while the tool is active use the default key for undo, without any modifiers.
+
+**Flood**
+Follow steps 1-3 from the _Paint_ guide above.
+4. Adjust the settings for flooding from the side panel.
+5. Press _Flood_.
+6. Adjust the flood properties from the redo panel.
 
 # Keymaps
 
@@ -79,9 +94,6 @@ The numbers correspond in order to: None, Linear, Smooth, Narrow.
 **I: Use Islands**
 
 **N: Normalize**
-
-**O: Oversampling**
-Hold O while pressing + or - to increase or decrease the oversampling value.
 
 **V: Volume (off for surface smoothing)**
 
@@ -130,10 +142,6 @@ Extends the smoothing across an island boundary by trying to find an equivalent 
 ### Normalize
 
 Normalize the averaged weights to a sum of 1.
-
-### Oversampling
-
-The number of iterations for the smoothing. If set to 1 only one smoothing pass is performed. Since neighbouring vertices are not necessarily in order this can lead to a slight jitter while painting. If the smoothing is done is more than one pass this jitter can be reduced. The strength of each pass is divided by the oversampling value for better control.
 
 ### Use Volume
 
