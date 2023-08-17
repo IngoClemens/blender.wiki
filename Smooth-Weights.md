@@ -91,6 +91,8 @@ The numbers correspond in order to: None, Linear, Smooth, Narrow.
 
 **A: Affect Selected**
 
+**F: Ignore Backside**
+
 **L: Ignore Lock**
 
 **I: Use Islands**
@@ -127,11 +129,15 @@ The brush falloff curve. The further away from the brush center a vertex is the 
 
 ### Use Selection
 
-If enabled _Affect Selected_ is evaluated to smooth either selected or unselected vertices. If disabled, all vertices will be affected, regardless their selection state.
+If enabled, _Affect Selected_ is evaluated to smooth either selected or unselected vertices. If disabled, all vertices will be affected, regardless their selection state.
 
 ### Affect Selected
 
 Smoothes only the selected vertices. When off only unselected vertices are affected.
+
+### Ignore Backside
+
+If enabled, all faces viewed from the back will be ignored for painting.
 
 ### Ignore Lock
 
