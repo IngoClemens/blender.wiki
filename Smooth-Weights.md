@@ -63,7 +63,9 @@ This is a known limitation because Blender needs to evaluate the deformed mesh t
 8. To undo the last stroke while the tool is active use the default key for undo, without any modifiers.
 
 **Flood**
-Follow steps 1-3 from the _Paint_ guide above.
+1. Select the mesh in _Object_ or _Weight Paint_ mode. There is no need to explicitly enter _Weight Paint_ mode.
+2. From the side panel in the 3D view choose the _Tool_ tab.
+3. Open the folder _Smooth Weights_.
 4. Adjust the settings for flooding from the side panel.
 5. Press _Flood_.
 6. Adjust the flood properties from the redo panel.
