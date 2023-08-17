@@ -45,7 +45,7 @@ The mesh needs to have at least two vertex groups for the panel and menu items t
 
 # Known Issues
 **Standard Brush Display**
-When smoothing the mesh in Blender's Weight Paint Mode the standard brush will be displayed along with the Smooth Weights brush because the standard brush display cannot be disabled when another tool is active.
+When smoothing the mesh in Blender's _Weight Paint_ mode the standard brush will be displayed along with the Smooth Weights brush because the standard brush display cannot be disabled when another tool is active.
 
 **Paint Position Precision**
 When painting on a currently deformed mesh smoothing weights will affect the position of the vertices. The deformed position is stored at the beginning of the stroke and is used for the duration of the stroke. If the position of a vertex changes too much over the course of the stroke the precision of the brush will gradually be reduced. To again improve the precision end the stroke and start a new one. Ending a stroke will trigger re-evaluation of the deformed points.
