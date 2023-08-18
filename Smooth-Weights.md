@@ -21,7 +21,7 @@ Blender has no direct way of limiting the number of vertex groups per vertex whe
 Smooth Weights directly allows to limit the number of groups while working and it's even possible to change the setting on the fly.
 
 **Flooding**
-To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_ and always uses the _Surface_ mode.
+To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
 
 **Maximum Control**
 All smooth-related settings can be adjusted while using the tool.
