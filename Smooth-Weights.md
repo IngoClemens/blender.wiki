@@ -111,7 +111,10 @@ Make sure to hover over the mesh.
 **G: Groups**
 Hold G while pressing + or - to increase or decrease the number of vertex groups.
 
-All keymaps are customizable from the add-on preferences.
+**Shift + RMB**
+Change the current frame by dragging the mouse left or right.
+
+All keymaps, except the frame change, are customizable from the add-on preferences.
 
 # Properties
 
