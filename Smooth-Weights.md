@@ -148,7 +148,7 @@ Smooth the weights of vertex groups even if these are locked.
 
 ### Use Islands
 
-Extends the smoothing across an island boundary by trying to find an equivalent vertex on a neighbouring island boundary in surface mode. This can help maintain mesh continuity during the deformation.
+Extends the smoothing across an island boundary by trying to find an equivalent vertex on a neighbouring island boundary. This can help maintain mesh continuity during the deformation.
 
 ### Normalize
 
