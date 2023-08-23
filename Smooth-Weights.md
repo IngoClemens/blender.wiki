@@ -23,6 +23,9 @@ Smooth Weights directly allows to limit the number of groups while working and i
 **Flooding**
 To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
 
+**Selection**
+Smooth Weights has a built-in, painting-style selection mode. This allows to directly create selections in pose without having to switch to edit mode.
+
 **Maximum Control**
 All smooth-related settings can be adjusted while using the tool.
 In addition, almost all keymaps are customizable from the preferences.
@@ -39,6 +42,8 @@ The add-on adds new menu items to _3D View (Object Mode) > Object > Smooth Weigh
 
 **Weights Menu**
 The add-on adds new menu items to _3D View (Weight Paint Mode) > Weights > Smooth Weights_.
+
+The object needs to be in _Object_ or _Weight Paint_ mode in order for the tool to show.
 
 # Requirements
 The mesh needs to have at least two vertex groups for the panel and menu items to show. There is no need to smooth weights for only one vertex group.
@@ -89,9 +94,13 @@ The numbers correspond in order to: None, Linear, Smooth, Narrow.
 
 **Q: Use Selection**
 
+**W: Select
+
+**E: Deselect
+
 **A: Affect Selected**
 
-**F: Ignore Backside**
+**X: Ignore Backside**
 
 **L: Ignore Lock**
 
@@ -110,6 +119,8 @@ Make sure to hover over the mesh.
 
 **G: Groups**
 Hold G while pressing + or - to increase or decrease the number of vertex groups.
+
+**F: Flood**
 
 **Shift + RMB: Frame Change**
 Change the current frame by dragging the mouse left or right.
