@@ -24,7 +24,7 @@ Smooth Weights directly allows to limit the number of groups while working and i
 To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
 
 **Selection**
-Smooth Weights has a built-in, painting-style selection mode. This allows to directly create selections in pose without having to switch to edit mode.
+Smooth Weights has a built-in, painting-style selection mode. This allows to directly create selections in pose without having to switch to edit mode. The selection colors are applied through vertex colors and don't show in special modes, like _Weight Paint_ mode.
 
 **Maximum Control**
 All smooth-related settings can be adjusted while using the tool.
@@ -94,9 +94,11 @@ The numbers correspond in order to: None, Linear, Smooth, Narrow.
 
 **Q: Use Selection**
 
-**W: Select
+**W: Toggle Select Mode**
 
-**E: Deselect
+**E: Toggle Deselect Mode**
+
+**C: Clear Selection**
 
 **A: Affect Selected**
 
