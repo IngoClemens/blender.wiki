@@ -30,6 +30,10 @@ Smooth Weights has a built-in, painting-style selection mode. This allows to dir
 All smooth-related settings can be adjusted while using the tool.
 In addition, almost all keymaps are customizable from the preferences.
 
+# Overview Video
+
+https://vimeo.com/857319525
+
 # Tool Access
 
 Smooth Weights can be found in:
