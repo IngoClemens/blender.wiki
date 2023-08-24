@@ -56,6 +56,9 @@ When smoothing the mesh in Blender's _Weight Paint_ mode the standard brush will
 When painting on a currently deformed mesh smoothing weights will affect the position of the vertices. The deformed position is stored at the beginning of the stroke and is used for the duration of the stroke. If the position of a vertex changes too much over the course of the stroke the precision of the brush will gradually be reduced. To again improve the precision end the stroke and start a new one. Ending a stroke will trigger re-evaluation of the deformed points.
 This is a known limitation because Blender needs to evaluate the deformed mesh to get the current point position which reduces performance during the current brush stroke.
 
+**Brush Undo**
+Undoing a stroke while Smooth Weights is active can be slow depending on the number of affected vertices. It's recommended to only undo with smaller groups or vertices. If broader changes need to be undone it's usually best to cancel the tool which resets the mesh before the tool has been entered.
+
 # Quick Start
 **Paint**
 1. Select the mesh in _Object_ or _Weight Paint_ mode. There is no need to explicitly enter _Weight Paint_ mode.
