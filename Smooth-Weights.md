@@ -179,7 +179,7 @@ Normalize the averaged weights to a sum of 1.
 
 ### Oversampling
 
-xxxx
+The number of iterations for the smoothing. If set to 1 only one smoothing pass is performed. The strength of each pass is divided by the oversampling value to avoid oversmoothing.
 
 ### Use Volume
 
