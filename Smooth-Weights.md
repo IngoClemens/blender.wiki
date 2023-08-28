@@ -117,6 +117,9 @@ The numbers correspond in order to: None, Linear, Smooth, Narrow.
 
 **N: Normalize**
 
+**O: Oversampling**
+Hold O while pressing + or - to increase or decrease the oversampling value.
+
 **V: Volume (off for surface smoothing)**
 
 **R: Volume Range**
@@ -173,6 +176,10 @@ Extends the smoothing across an island boundary by trying to find an equivalent 
 ### Normalize
 
 Normalize the averaged weights to a sum of 1.
+
+### Oversampling
+
+xxxx
 
 ### Use Volume
 
