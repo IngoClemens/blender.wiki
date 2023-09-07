@@ -289,4 +289,6 @@ The symmetry map can be retrieved from the mesh using the following Python code
 
 <samp>print("The sibling of vertex {index} is vertex {sibling_index}")</samp>
 
+`this is code`
+
 The map is an array of integers. The position of a value indicates the vertex index on one side and the value the sibling vertex on the other side. Unmapped vertices are marked with -1.
