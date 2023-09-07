@@ -280,6 +280,7 @@ Copies all vertex weights and vertex group assignments from one side of the mesh
 The symmetry map can be retrieved from the mesh using the following Python code
 
 Boxed
+
 <samp>import bpy
 symMap = bpy.context.active_object.data['br_symmetry_map']
 index = 5
