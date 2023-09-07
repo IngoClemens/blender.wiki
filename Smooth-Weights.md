@@ -281,9 +281,7 @@ The symmetry map can be retrieved from the mesh using the following Python code
 
 Boxed
 <samp>import bpy
-# Get the symmetry map.
 symMap = bpy.context.active_object.data['br_symmetry_map']
-# Get the sibling index.
 index = 5
 sibling_index = symMap[index]
 print("The sibling of vertex {index} is vertex {sibling_index}")</samp>
