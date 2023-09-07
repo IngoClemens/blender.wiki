@@ -275,16 +275,17 @@ Defines in which direction the mirroring will be applied. The axis of the mirror
 **Mirror Weights**
 Copies all vertex weights and vertex group assignments from one side of the mesh to the other. If the mesh is in _Object_ mode all weights will be copied. If the mesh is in _Edit_ mode only the current selection will be used. All side-related vertex group names will be swapped and various naming conventions are supported (left/right, lt/rt, lft/rgt, lf/rg, l/r; all in upper-/lower-case).
 
-##Python Access
+## Python Access
 
 The symmetry map can be retrieved from the mesh using the following Python code
 
-`import bpy`
-`# Get the symmetry map.`
-`symMap = bpy.context.active_object.data['br_symmetry_map']`
-`# Get the sibling index.`
-`index = 5`
-`sibling_index = symMap[index]`
-`print("The sibling of vertex {index} is vertex {sibling_index}")`
+Boxed
+<samp>import bpy
+# Get the symmetry map.
+symMap = bpy.context.active_object.data['br_symmetry_map']
+# Get the sibling index.
+index = 5
+sibling_index = symMap[index]
+print("The sibling of vertex {index} is vertex {sibling_index}")</samp>
 
 The map is an array of integers. The position of a value indicates the vertex index on one side and the value the sibling vertex on the other side. Unmapped vertices are marked with -1.
