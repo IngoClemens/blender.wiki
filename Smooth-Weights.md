@@ -279,12 +279,14 @@ Copies all vertex weights and vertex group assignments from one side of the mesh
 
 The symmetry map can be retrieved from the mesh using the following Python code
 
-Boxed
+<samp>import bpy</samp>
 
-<samp>import bpy
-symMap = bpy.context.active_object.data['br_symmetry_map']
-index = 5
-sibling_index = symMap[index]
-print("The sibling of vertex {index} is vertex {sibling_index}")</samp>
+<samp>symMap = bpy.context.active_object.data['br_symmetry_map']</samp>
+
+<samp>index = 5</samp>
+
+<samp>sibling_index = symMap[index]</samp>
+
+<samp>print("The sibling of vertex {index} is vertex {sibling_index}")</samp>
 
 The map is an array of integers. The position of a value indicates the vertex index on one side and the value the sibling vertex on the other side. Unmapped vertices are marked with -1.
