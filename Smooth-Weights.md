@@ -30,13 +30,21 @@ Smooth Weights has a built-in, painting-style selection mode. This allows to dir
 All smooth-related settings can be adjusted while using the tool.
 In addition, almost all keymaps are customizable from the preferences.
 
+**Topological Symmetry**
+When smoothing weights the values and vertex group assignments can be directly mirrored to the other side of the mesh. Symmetry is available if a symmetry map has been set up in advance in the _Symmetry Map_ section of the _Mesh Properties_ panel.
+Alternatively, weights can be mirrored afterwards via the _Symmetry Map_ panel.
+
+**Symmetry Map**
+Smooth Weights features a secondary tool to process a mesh for symmetry. Position-based symmetry is supported as well as topological symmetry. It is able to handle all sorts of symmetrical meshes, even with multiple islands.
+The result is the symmetry map which can be used for anything mirror related. Currently the map is only used by the smooth weights brush and the _Mirror Weights_ operator also available in the _Symmetry Map_ panel.
+
 # Overview Video
 
 https://vimeo.com/857319525
 
 # Tool Access
 
-Smooth Weights can be found in:
+**Smooth Weights** can be found in:
 
 **3D View Side Panel**
 The _Tool_ tab contains a folder with the name _Smooth Weights_
@@ -48,6 +56,10 @@ The add-on adds new menu items to _3D View (Object Mode) > Object > Smooth Weigh
 The add-on adds new menu items to _3D View (Weight Paint Mode) > Weights > Smooth Weights_.
 
 The object needs to be in _Object_ or _Weight Paint_ mode in order for the tool to show.
+
+**Symmetry Map** can be found in:
+
+**Mesh Properties Panel**
 
 # Requirements
 The mesh needs to have at least two vertex groups for the panel and menu items to show. There is no need to smooth weights for only one vertex group.
@@ -132,6 +144,8 @@ Make sure to hover over the mesh.
 **G: Groups**
 Hold G while pressing + or - to increase or decrease the number of vertex groups.
 
+**T: Use Symmetry**
+
 **F: Flood**
 
 **Shift + RMB: Frame Change**
@@ -196,3 +210,68 @@ Enables limiting of the maximum number of vertex groups a vertex can be assigned
 ### Max Groups
 
 The maximum number of vertex groups a vertex can be assigned to.
+
+### Use Symmetry
+
+Enables symmetrical smoothing if a symmetry exists and is defined for the affected vertices. Active symmetry does not also mirror the brush circle.
+
+# Symmetry Map
+
+Symmetry map is a utility tool designed to make processing of any type of symmetrical meshes easier. It supports position-based symmetry as well as topological symmetry across multiple islands of the same mesh. The advantage is that the mapping only needs to be performed once and can then be reliably reused for various operations. It provides gains in accuracy, because once a vertex has been mapped it will never fail, as well as speed, because symmetrical points don't need to be found for every operation over and over.
+
+## Operators
+
+Symmetry Map is found in the _Mesh Properties_ panel, which is divided into two sections:
+
+### Mapping
+
+This section contains the operators for creating, editing and deleting the symmetry map. It also provides a status information about the current mapping at the top.
+
+**Axis**
+Defines the axis of symmetry.
+
+**Tolerance**
+The tolerance value for finding symmetrical points. Lower values mean stricter accuracy while higher values might cause false assignments. For topological symmetry this is used to find a base center edge while for partial symmetry it's used to find matching point positions. If set to 0 (default) an automatic, internal value is calculated based on edge-length. For topological symmetry it's best to to leave the value at 0 while for partial symmetry a small tolerance should be set. When adding partial symmetry a selection of two vertices can be used to set the tolerance automatically if the property is left at 0.
+
+**Verbose**
+This writes the mapping process results to the command output. Only used for debugging purposes.
+
+**Create Map**
+Starts the automatic mapping process and evaluates the mesh. All verified islands will be mapped and the stored in the symmetry map on the mesh. If the mesh is in _Object_ mode all islands will be mapped automatically. If the mesh is in _Edit_ mode the currently selected edge will be used as the user defined edge of symmetry to map the related island. Only one edge selection is supported.
+
+**Add To Map**
+This allows to add islands to the symmetry map which failed during the automatic mapping process. There are three types of mesh islands which can be mapped like following:
+- **Spanning Island** The island has topological symmetry but the center edge is too far off the center of the mesh. Select the edge to be used as the center edge and press _Add To Map_.
+- **Spanning Island - no center** An island might have topological symmetry but misses a center edge loop. In this case two matching edges to either side of the mesh need to be selected before running the operator.
+- **Island Pair** Two islands which are symmetrical to each other on both sides of the mesh. Select two matching edges, one from each island, and run the operator.
+
+**Add Partial Symmetry**
+Partial symmetrical meshes usually lack topological symmetry; they are different, in parts, to either side of the mesh. Processing and mapping these islands is only possible by matching point positions. They also lack the ability to be completely mappable, due to the nature of asymmetry.
+The mapping process tries to find matching symmetrical vertices based on the position and a tolerance value. A lower tolerance value might miss a matching pair whereas a higher value finds too many matches, which results in a failed mapping. The usable approach is try various tolerance values and compare the results.
+
+Partial mapping is also additive; this means that once vertices have been mapped they will be ignored in the next pass. This allows to perform several consecutive operations with different settings.
+
+To further improve the workflow of partial mapping it's possible to guide the matching process with a semi-automatic tolerance value. This is done by selecting two matching vertices from both sides of the mesh, i.e. from the side view. The position can be slighly offset. This relative offset will then be used to set the tolerance value for the next operation only. This way it's possible to extend the map by mapping vertices with increasing tolerance values.
+
+**Select Mapped**
+This puts the mesh into _Edit_ mode and selects all vertices which have been successfully mapped.
+
+**Select Unmapped**
+This puts the mesh into _Edit_ mode and selects all vertices which have no assigned sibling on the other side of the mesh.
+
+**Select Sibling**
+Takes the current vertex selection and additionally selects the related sibling vertices on the other side of the mesh.
+
+**Delete Map**
+Removes the symmetry map from the mesh.
+
+### Mirroring
+
+This section contains the tools which take advantage of an existing symmetry map. Currently the use is limited to the _Smooth Weights_ brush and the _Mirror Weights_ tool below. Since the symmetry map is stored in a custom property of the mesh it can be easily accessed and used.
+
+**Direction From**
+Defines in which direction the mirroring will be applied. The axis of the mirroring is set in the _Mapping_ section of the panel. _Positive_ means that the weights from the positive side of the mesh will be copied to the negative side and _Negative_ will copy to the positive side.
+
+**Mirror Weights**
+Copies all vertex weights and vertex group assignments from one side of the mesh to the other. If the mesh is in _Object_ mode all weights will be copied. If the mesh is in _Edit_ mode only the current selection will be used. All side-related vertex group names will be swapped and various naming conventions are supported (left/right, lt/rt, lft/rgt, lf/rg, l/r; all in upper-/lower-case).
+
