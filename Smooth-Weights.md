@@ -139,10 +139,8 @@ Hold R while dragging the cursor left/right to adjust the range.
 Hold Shift for faster adjustment and Ctrl for slower.
 Make sure to hover over the mesh.
 
-**M: Limit Max Groups**
-
 **G: Groups**
-Hold G while pressing + or - to increase or decrease the number of vertex groups.
+Hold G while pressing + or - to increase or decrease the number of vertex groups. Zero ignores any group limit.
 
 **T: Use Symmetry**
 
@@ -203,13 +201,9 @@ Enables the _Volume_ mode where weights are smoothed based on the vertex distanc
 
 The fraction of the brush size in which neighbouring vertices are considered for smoothing for each vertex in volume mode. This is equivalent to connected vertices in _Surface_ mode. The range factor acts as a multiplier for the _Radius_ value.
 
-### Limit Groups
-
-Enables limiting of the maximum number of vertex groups a vertex can be assigned to.
-
 ### Max Groups
 
-The maximum number of vertex groups a vertex can be assigned to.
+The maximum number of vertex groups a vertex can be assigned to. If set to zero limiting of the maximum number of vertex groups is disabled.
 
 ### Use Symmetry
 
