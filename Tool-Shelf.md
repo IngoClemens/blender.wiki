@@ -149,3 +149,10 @@ By default all properties are organized in a single layout column, making them a
 3. From the **Command** dropdown menu choose the group or tool. Tools are indented in the list for better recignition. If a group name is selected the entire group with all included tools is imported. If a tool name is selected only this tool will be imported.
 4. From the **Group** dropdown menu choose the group the tool should be added to.
 5. Press **Import**.
+
+
+## Add a new language
+Adding a new language for the interface only requires a few steps.
+1. Create a new language file. There is a separate file for each language located in the subfolder *locales* of the add-on. The naming convention follows the ISO 639-1 language codes. Use the *strings_en.py* as a starting point for an automated translation and correct the result if needed.
+2. To add the new language to the selector in the add-on preferences it's necessary to edit the file *language.py*. Add the new language to the variables *LANGUAGE_FILES* and *LANGUAGE_ITEMS*, following the style of the existing items.
+3. Restart Blender.
