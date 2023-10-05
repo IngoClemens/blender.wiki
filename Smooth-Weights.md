@@ -209,6 +209,13 @@ The fraction of the brush size in which neighbouring vertices are considered for
 
 The maximum number of vertex groups a vertex can be assigned to. If set to zero limiting of the maximum number of vertex groups is disabled.
 
+### Vertex Groups
+
+This option allows to define which type of vertex group is affected by the smoothing.
+* **All** Smooth all vertices regardless of the vertex group type - deforming or non-deforming.
+* **Deform** Only vertex groups which belong to deforming bones will be affected by the smoothing.
+* **Other** Only vertex groups which don't belong to deforming bones will be affected by the smoothing.
+
 ### Use Symmetry
 
 Enables symmetrical smoothing if a symmetry exists and is defined for the affected vertices. Active symmetry does not also mirror the brush circle.
