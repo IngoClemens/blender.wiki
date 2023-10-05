@@ -144,6 +144,11 @@ Make sure to hover over the mesh.
 **G: Groups**
 Hold G while pressing + or - to increase or decrease the number of vertex groups. Zero ignores any group limit.
 
+**D: Vertex Group (Type)**
+Hold D while pressing + or - to define which vertex group type is affected: Deformation, Non-Deformation or All.
+
+**J: Blend Border**
+
 **T: Use Symmetry**
 
 **F: Flood**
@@ -215,6 +220,10 @@ This option allows to define which type of vertex group is affected by the smoot
 * **All** Smooth all vertices regardless of the vertex group type - deforming or non-deforming.
 * **Deform** Only vertex groups which belong to deforming bones will be affected by the smoothing.
 * **Other** Only vertex groups which don't belong to deforming bones will be affected by the smoothing.
+
+### Blend Border
+
+Blend open vertex group borders with the surrounding vertices which are not affected by any vertex group. This property is available with Vertex Group Type 'Other'. When off, the border of a vertex group will not directly be affected.
 
 ### Use Symmetry
 
