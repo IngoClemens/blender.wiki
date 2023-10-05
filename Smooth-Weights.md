@@ -49,6 +49,8 @@ https://vimeo.com/857319525
 **3D View Side Panel**
 The _Tool_ tab contains a folder with the name _Smooth Weights_
 
+It's possible to customize the location of the tool from the add-on preferences. Other options are a custom Smooth Weights tab in the 3D View Side Panel or a custom panel in the mesh properties panel.
+
 **Object Menu**
 The add-on adds new menu items to _3D View (Object Mode) > Object > Smooth Weights_.
 
@@ -148,6 +150,8 @@ Hold G while pressing + or - to increase or decrease the number of vertex groups
 
 **Shift + RMB: Frame Change**
 Change the current frame by dragging the mouse left or right.
+
+**Y: Pie menu**
 
 All keymaps, except the frame change, are customizable from the add-on preferences.
 
@@ -268,6 +272,11 @@ Defines in which direction the mirroring will be applied. The axis of the mirror
 
 **Mirror Weights**
 Copies all vertex weights and vertex group assignments from one side of the mesh to the other. If the mesh is in _Object_ mode all weights will be copied. If the mesh is in _Edit_ mode only the current selection will be used. All side-related vertex group names will be swapped and various naming conventions are supported (left/right, lt/rt, lft/rgt, lf/rg, l/r; all in upper-/lower-case).
+
+## Customizability
+Smooth Weights offers a wide range of customizable options, available in the add-on preferences. These include setting preferred keymaps for favourite properties, colors and an individual layout for the pie menu.
+
+Since the level of customization can be quite high it's possible to save the current configuration in case a fresh installation of Blender is required. The current setup is saved as a file with the name _config.json_ in the folder of the add-on. Save the file to a backup location and copy it back once the new setup is installed and running.
 
 ## Python Access
 
