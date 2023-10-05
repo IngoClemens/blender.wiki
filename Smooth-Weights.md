@@ -273,11 +273,6 @@ Defines in which direction the mirroring will be applied. The axis of the mirror
 **Mirror Weights**
 Copies all vertex weights and vertex group assignments from one side of the mesh to the other. If the mesh is in _Object_ mode all weights will be copied. If the mesh is in _Edit_ mode only the current selection will be used. All side-related vertex group names will be swapped and various naming conventions are supported (left/right, lt/rt, lft/rgt, lf/rg, l/r; all in upper-/lower-case).
 
-## Customizability
-Smooth Weights offers a wide range of customizable options, available in the add-on preferences. These include setting preferred keymaps for favourite properties, colors and an individual layout for the pie menu.
-
-Since the level of customization can be quite high it's possible to save the current configuration in case a fresh installation of Blender is required. The current setup is saved as a file with the name _config.json_ in the folder of the add-on. Save the file to a backup location and copy it back once the new setup is installed and running.
-
 ## Python Access
 
 The symmetry map can be retrieved from the mesh using the following Python code
@@ -293,3 +288,8 @@ The symmetry map can be retrieved from the mesh using the following Python code
 <samp>print(f"The sibling of vertex {index} is vertex {sibling_index}")</samp>
 
 The map is an array of integers. The position of a value indicates the vertex index on one side and the value the sibling vertex on the other side. Unmapped vertices are marked with -1.
+
+# Customizability
+Smooth Weights offers a wide range of customizable options, available in the add-on preferences. These include setting preferred keymaps for favourite properties, colors and an individual layout for the pie menu.
+
+Since the level of customization can be quite high it's possible to save the current configuration in case a fresh installation of Blender is required. The current setup is saved as a file with the name _config.json_ in the folder of the add-on. Save the file to a backup location and copy it back once the new setup is installed and running.
