@@ -49,7 +49,7 @@ https://vimeo.com/857319525
 **3D View Side Panel**
 The _Tool_ tab contains a folder with the name _Smooth Weights_
 
-It's possible to customize the location of the tool from the add-on preferences. Other options are a custom Smooth Weights tab in the 3D View Side Panel or a custom panel in the mesh properties panel.
+It's possible to customize the location of the tool from the add-on preferences. An alternative placement is a custom Smooth Weights tab in the 3D View Side Panel.
 
 **Object Menu**
 The add-on adds new menu items to _3D View (Object Mode) > Object > Smooth Weights_.
