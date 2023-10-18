@@ -12,3 +12,6 @@
 
 # Video
 https://vimeo.com/692178682
+
+# Known Issues
+Creating a custom preview for the selected collection is a two-step process due to a context restriction in Blender. When choosing **Render > Render Selected Collection** first only the collection gets marked as an asset but no custom preview image is assigned. To generate and assign the preview select the collection asset in the Asset Browser and choose **Render > Update Selected Asset** or press the **Update** button located in the asset's preview area.
