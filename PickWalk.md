@@ -34,7 +34,7 @@ Identifiers can be used as a prefix (i.e. _left__), suffix (i.e. __left_) or emb
 
 Identifiers can also be written in just lowercase (i.e. _left_), only uppercase (i.e. _LEFT_) or capitalised (i.e. _Left_).
 
-Identifiers can either use underscore "_" or period "." separators.
+Identifiers can either use underscore '_' or period '.' separators.
 
 ## Components
 
