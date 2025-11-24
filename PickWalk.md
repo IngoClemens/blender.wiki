@@ -12,19 +12,20 @@ Keymaps are registered for the 3D view, Outliner, Graph Editor and Dope Sheet.
 
 ## Keymaps
 
-- Ctrl + Up Arrow: Select parent
-- Ctrl + Down Arrow: Select Child
-- Ctrl + Right Arrow: Select Next Child Sibling
-- Ctrl + Left Arrow: Select Previous Child Sibling
+- Ctrl/Cmd + Up Arrow: Select parent
+- Ctrl/Cmd + Down Arrow: Select Child
+- Ctrl/Cmd + Right Arrow: Select Next Child Sibling
+- Ctrl/Cmd + Left Arrow: Select Previous Child Sibling
 
-- Ctrl + Shift + Arrow Key: Keep the current selection and add the parent
-                          or child.
-- Ctrl + Alt + Left/Right Arrow: Select Opposite. When in mesh edit mode it cycles through the connected vertices.
+- Ctrl/Cmd + Shift + Arrow Key: Keep the current selection and add the parent or child.
+- Ctrl/Cmd + Alt + Left/Right Arrow: Select Opposite. When in mesh edit mode it cycles through the connected vertices.
 
 ### Note for macOS users
+
 On macOS, the key combination Ctrl + Left/Right Arrow is reserved by the operating system for system-wide text navigation. Because these shortcuts are intercepted at the OS level, Blender cannot reliably detect or use them in its own keymap. As a result, this combination appears not to be recognized within Blender. For consistency, the Cmd key is used instead, and the equivalent shortcut becomes Cmd + Left/Right Arrow on macOS.
 
 ## Side Identifiers
+
 The default side identifiers recognised are:
 
 *left/right, lft/rgt, lt/rt, lf/rg, l/r*
@@ -36,9 +37,11 @@ Identifiers can also be written in just lowercase (i.e. _left_), only uppercase 
 Identifiers can either use underscore "_" or period "." separators.
 
 ## Components
+
 Pickwalking can be used in Edit Mode for mesh and curve objects to navigate between vertices and curve points.
 
 ### Mesh
+
 Mesh vertex navigation is based on the screen direction and therefore is influenced by the view direction. If a vertex cannnot be assigned to one of the four available directions it cannot be selected. This is the case when more than four vertices/edges are connected to one vertex.
 
 To access all connected vertices of a vertex use *Ctrl/Cmd + Alt + Left/Right Arrow* to cycle between these.
@@ -46,4 +49,5 @@ To access all connected vertices of a vertex use *Ctrl/Cmd + Alt + Left/Right Ar
 When pickwalking between vertices of a set of extruded edges you can use *Ctrl/Cmd + Up/Right* to select the next vertex and *Ctrl/Cmd + Down/Left* to select the previous vertex.
 
 ### Curve
+
 When pickwalking between points of a curve you can use *Ctrl/Cmd + Up/Right* to select the next vertex and *Ctrl/Cmd + Down/Left* to select the previous vertex. When reaching the last/first point the selection wraps and the first/last point is selected respectively.
