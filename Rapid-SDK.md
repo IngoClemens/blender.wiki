@@ -24,7 +24,7 @@ When going into Edit Mode only driven properties are being recorded and evaluate
 
 After editing the driven value and leaving Edit Mode either existing driven keypoints are updated or a new keypoint is created. Any previously muted driver curves are set back to active.
 
-These simple steps allow _Rapid SDK_ to evaluate and choose the current mode based on the selection and furthermore, take only the changing properties into consideration. Therefore it's necessary to setup more complex relationships in a one-by-one fashion to guarantee that only the right properties are considered for the setup.
+These simple steps allow _Rapid SDK_ to evaluate and choose the current mode based on the selection and furthermore, take only the changing properties into consideration. Therefore, it's necessary to set up more complex relationships in a one-by-one fashion to guarantee that only the right properties are considered for the setup.
 
 ---
 
@@ -44,7 +44,7 @@ _Rapid SDK_ is designed to be used on two modes: Creating a driving relationship
 2. Run _Rapid SDK_. This stores the current values. All properties which are not already driven or animated but change over the course of the setup will be part of the relationship.  
 3. Select the driver and modify it to define the end range of the relationship.  
 4. Select the driven object or objects and adjust these accordingly.  
-5. Run _Rapid SDK_ again to finally setup the driver.  
+5. Run _Rapid SDK_ again to finally set up the driver.  
 
 ### Edit Mode
 
@@ -62,4 +62,4 @@ If the selection changes while in Edit Mode and _Rapid SDK_ is run the driver cu
 ## Limitations
 
 1. When editing a relationship only one object can be selected.  
-2. Supported properties for the auto-detection of changed values are the default properties location, rotation and scale. Also any number based custom properties and shape keys for meshes and curves. Not included are non-mesh properties (i.e. lights) as well as modifiers.
+2. Supported properties for the auto-detection of changed values are the default properties location, rotation and scale. Also, any number based custom properties and shape keys for meshes and curves. Not included are non-mesh properties (i.e. lights) as well as modifiers.
