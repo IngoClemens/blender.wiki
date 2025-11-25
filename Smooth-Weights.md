@@ -18,7 +18,7 @@ If a vertex group is locked the weights cannot be changed during the smoothing p
 
 **Number Of Maximum Groups**  
 Blender has no direct way of limiting the number of vertex groups per vertex when painting weights. Even though there are ways, these are not directly accessible in primary tools. But depending on the production requirements it might be necessary to make sure that a maximum number of groups is not exceeded.
-_Smooth Weights_ directly allows to limit the number of groups while working and it's even possible to change the setting on the fly.
+_Smooth Weights_ directly allows to limit the number of groups while working, and it's even possible to change the setting on the fly.
 
 **Flooding**  
 To further speed up the smoothing of specific areas to acquire a homogeneous result it's possible to smooth all vertices at the same time using _Flood_ without having to resort to painting. Flooding is usually combined with _Affect Selected_.
@@ -32,11 +32,11 @@ In addition, almost all keymaps are customizable from the preferences.
 
 **Topological Symmetry**  
 When smoothing weights the values and vertex group assignments can be directly mirrored to the other side of the mesh. Symmetry is available if a _Symmetry Map_ has been set up in advance in the _Symmetry Map_ section of the _Mesh Properties_ panel.
-Alternatively, weights can be mirrored afterwards via the _Symmetry Map_ panel.
+Alternatively, weights can be mirrored afterward via the _Symmetry Map_ panel.
 
 **Symmetry Map**  
 _Smooth Weights_ features a secondary tool to process a mesh for symmetry. Position-based symmetry is supported as well as topological symmetry. It is able to handle all sorts of symmetrical meshes, even with multiple islands.
-The result is the _Symmetry Map_ which can be used for anything mirror related. Currently the map is only used by the _Smooth Weights_  brush and the _Mirror Weights_ operator also available in the _Symmetry Map_ panel.
+The result is the _Symmetry Map_ which can be used for anything mirror related. Currently, the map is only used by the _Smooth Weights_  brush and the _Mirror Weights_ operator also available in the _Symmetry Map_ panel.
 
 ---
 
@@ -266,7 +266,7 @@ This section contains the operators for creating, editing and deleting the _Symm
 Defines the axis of symmetry.
 
 **Tolerance**  
-The tolerance value for finding symmetrical points. Lower values mean stricter accuracy while higher values might cause false assignments. For topological symmetry this is used to find a base center edge while for partial symmetry it's used to find matching point positions. If set to 0 (default) an automatic, internal value is calculated based on edge-length. For topological symmetry it's best to to leave the value at 0 while for partial symmetry a small tolerance should be set. When adding partial symmetry a selection of two vertices can be used to set the tolerance automatically if the property is left at 0.
+The tolerance value for finding symmetrical points. Lower values mean stricter accuracy while higher values might cause false assignments. For topological symmetry this is used to find a base center edge while for partial symmetry it's used to find matching point positions. If set to 0 (default) an automatic, internal value is calculated based on edge-length. For topological symmetry it's best to leave the value at 0 while for partial symmetry a small tolerance should be set. When adding partial symmetry a selection of two vertices can be used to set the tolerance automatically if the property is left at 0.
 
 **Verbose**  
 This writes the mapping process results to the command output. Only used for debugging purposes.
@@ -286,7 +286,7 @@ The mapping process tries to find matching symmetrical vertices based on the pos
 
 Partial mapping is also additive; this means that once vertices have been mapped they will be ignored in the next pass. This allows to perform several consecutive operations with different settings.
 
-To further improve the workflow of partial mapping it's possible to guide the matching process with a semi-automatic tolerance value. This is done by selecting two matching vertices from both sides of the mesh, i.e. from the side view. The position can be slighly offset. This relative offset will then be used to set the tolerance value for the next operation only. This way it's possible to extend the map by mapping vertices with increasing tolerance values.
+To further improve the workflow of partial mapping it's possible to guide the matching process with a semi-automatic tolerance value. This is done by selecting two matching vertices from both sides of the mesh, i.e. from the side view. The position can be slightly offset. This relative offset will then be used to set the tolerance value for the next operation only. This way it's possible to extend the map by mapping vertices with increasing tolerance values.
 
 **Select Mapped**  
 This puts the mesh into _Edit_ mode and selects all vertices which have been successfully mapped.
@@ -302,7 +302,7 @@ Removes the _Symmetry Map_ from the mesh.
 
 #### Mirroring
 
-This section contains the tools which take advantage of an existing _Symmetry Map_. Currently the use is limited to the _Smooth Weights_ brush and the _Mirror Weights_ tool below. Since the _Symmetry Map_ is stored in a custom property of the mesh it can be easily accessed and used.
+This section contains the tools which take advantage of an existing _Symmetry Map_. Currently, the use is limited to the _Smooth Weights_ brush and the _Mirror Weights_ tool below. Since the _Symmetry Map_ is stored in a custom property of the mesh it can be easily accessed and used.
 
 **Direction From**  
 Defines in which direction the mirroring will be applied. The axis of the mirroring is set in the _Mapping_ section of the panel. _Positive_ means that the weights from the positive side of the mesh will be copied to the negative side and _Negative_ will copy to the positive side.
