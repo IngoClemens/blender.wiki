@@ -29,7 +29,7 @@ A tool can also contain one or more properties if it's necessary to specify how 
 
 ### Set
 
-A set is a special case of tool which contains multiple buttons, where each button can have it's own command or script.  
+A set is a special case of tool which contains multiple buttons, where each button can have its own command or script.  
 A set can also have one or more properties which are available for all buttons contained in the set.
 
 ---
@@ -84,7 +84,7 @@ To add a tool with more than one property enter the names for the properties in 
 
 ### Property Row
 
-By default all properties are organized in a single layout column, making them appear stacked in the panel. To safe space or organize them visually it's possible to have two or more properties aligned in a row. When entering the property names in the _Name_ field enclose the ones to be grouped in either round or corner brackets, i.e. _(X Axis;Y Axis;Z Axis)_ or _[X Axis;YAxis;Z Axis]_. The values in the _Value_ field don't need to be grouped. When more than two properties are grouped their labels will not be shown to safe space.
+By default, all properties are organized in a single layout column, making them appear stacked in the panel. To safe space or organize them visually it's possible to have two or more properties aligned in a row. When entering the property names in the _Name_ field enclose the ones to be grouped in either round or corner brackets, i.e. _(X Axis;Y Axis;Z Axis)_ or _[X Axis;YAxis;Z Axis]_. The values in the _Value_ field don't need to be grouped. When more than two properties are grouped their labels will not be shown to safe space.
 
 ### Create a Tool Set
 
@@ -102,7 +102,7 @@ By default all properties are organized in a single layout column, making them a
 1. Select the group the toggle should be placed in from the _Group_ dropdown menu.  
 2. Choose the tool the new toggle should be added after from the _After Tool_ dropdown menu.  
 3. Activate the _Add-on Toggle_ checkbox.  
-4. Select the add-on from the _Add-on_ dopdown menu. _Note_: Not all add-ons can be activated/deactivated outside of the preferences window. If a add-on is not listed it's likely that it's not compatible with the toggle script. For any non-default Blender add-ons please also check if toggling the add-on creates any errors in the console window.  
+4. Select the add-on from the _Add-on_ dopdown menu. _Note_: Not all add-ons can be activated/deactivated outside the preferences window. If a add-on is not listed it's likely that it's not compatible with the toggle script. For any non-default Blender add-ons please also check if toggling the add-on creates any errors in the console window.  
 5. Optionally edit the _Name_ and _Tooltip_ for the add-on.  
 6. Press _Add Tool_.
 
@@ -132,7 +132,7 @@ By default all properties are organized in a single layout column, making them a
 3. Edit the tool data as when adding a tool. To keep the current data contained in a field it's also possible to put in an asterisk (\*) for better readability.  
 4. Press _Edit_.
 
-> _When editing tools the _Add-on Toggle_ and _New Set_ checkboxes are being shown, to indicate if a tool belongs to either of them. This assignment is read-only, even though it's possible to toggle the state of the checkbox; changing the state doesn't affect the updated configuration._
+> When editing tools the _Add-on Toggle_ and _New Set_ checkboxes are being shown, to indicate if a tool belongs to either of them. This assignment is read-only, even though it's possible to toggle the state of the checkbox; changing the state doesn't affect the updated configuration.
 
 ---
 
@@ -142,7 +142,7 @@ By default all properties are organized in a single layout column, making them a
 
 1. Select the group you want to reorder from the _Group_ dropdown menu.  
 2. Make sure the _Tool_ dropdown menu shows _––– Select –––_.  
-3. Press the _Move Up_ or _Move Down_ button to change the position of the group in the list. The new order is only being updated when applying the changes. But when opening the _Group_ downdown list the changed position can be reviewed.  
+3. Press the _Move Up_ or _Move Down_ button to change the position of the group in the list. The new order is only being updated when applying the changes. But when opening the _Group_ dropdown list the changed position can be reviewed.  
 4. Press _Apply Order_.
 
 
@@ -150,7 +150,7 @@ By default all properties are organized in a single layout column, making them a
 
 1. Select the group the tool belongs to from the _Group_ dropdown menu.  
 2. Select the tool you want to reorder from the _Tool_ dropdown menu.  
-3. Press the _Move Up_ or _Move Down_ button to change the position of the tool in the list. The new order is only being updated when applying the changes. But when opening the _Tool_ downdown list the changed position can be reviewed.  
+3. Press the _Move Up_ or _Move Down_ button to change the position of the tool in the list. The new order is only being updated when applying the changes. But when opening the _Tool_ dropdown list the changed position can be reviewed.  
 4. Press _Apply Order_.
 
 ---
@@ -168,7 +168,7 @@ By default all properties are organized in a single layout column, making them a
 
 1. Press the folder icon to the right of the _Import_ field.  
 2. Select the JSON file of the configuration you want to import a group or tool from.  
-3. From the _Command_ dropdown menu choose the group or tool. Tools are indented in the list for better recignition. If a group name is selected the entire group with all included tools is imported. If a tool name is selected only this tool will be imported.  
+3. From the _Command_ dropdown menu choose the group or tool. Tools are indented in the list for better recognition. If a group name is selected the entire group with all included tools is imported. If a tool name is selected only this tool will be imported.  
 4. From the _Group_ dropdown menu choose the group the tool should be added to.  
 5. Press _Import_.
 
